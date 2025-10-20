@@ -1,0 +1,27 @@
+# Binaries
+google-docs-downloader
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# OAuth credentials and tokens
+credentials.json
+token.json
+
+# Downloaded files
+*.pdf
+*.docx
+*.html
+*.txt
+*.odt
+*.rtf
+
+# Go build artifacts
+*.test
+*.out
+
+# Dependency directories
+vendor/
+bin/
